@@ -1,4 +1,4 @@
-# -tajamulhussain-de
+
 <h1 align="center">Hi, I'm Tajamul Hussain 👋</h1>
 <h3 align="center">Senior Data Engineer | Azure Databricks | PySpark | Python | SQL</h3>
 <p align="center">
@@ -83,6 +83,14 @@ Technologies: AWS, Snowflake, dbt, Python, SQL.
 
 ⸻
 
-🤝 Connect With Me
+## 🤝 Connect With Me
 
-LinkedIn | GitHub
+<p align="center">
+  <a href="https://www.linkedin.com/in/tajamulhussainca/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/tajamulhussain-de" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
