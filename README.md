@@ -1,89 +1,115 @@
-
 <h1 align="center">Hi, I'm Tajamul Hussain 👋</h1>
-<h3 align="center">Senior Data Engineer | Azure Databricks | PySpark | Python | SQL</h3>
+<h3 align="center">Senior Data Engineer | Azure Databricks | PySpark | Python | SQL | Snowflake</h3>
 <p align="center">
-  Building scalable data platforms, modern data pipelines, and enterprise lakehouse solutions.
+  Designing and building scalable data platforms, enterprise ETL/ELT pipelines, and modern cloud-based Lakehouse solutions.
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/tajamulhussainca/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/tajamulhussain-de">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
 ⸻
 
-## 👨‍💻 About Me
+👨‍💻 About Me
 
-Senior Data Engineer with 10+ years of experience designing and developing scalable data engineering solutions.
+Senior Data Engineer with 10+ years of experience designing, developing, and optimizing enterprise-scale data engineering solutions across Banking, Insurance, and Healthcare domains.
 
-I specialize in building enterprise data pipelines, modern Lakehouse architectures, and cloud-based data platforms using Python, PySpark, SQL, Azure Databricks, and Snowflake.
+Experienced in building scalable data platforms, modern Lakehouse architectures, and high-performance ETL/ELT pipelines using Azure Databricks, PySpark, Python, SQL, Delta Lake, and Snowflake.
 
-My focus areas include:
+My experience spans enterprise data integration, cloud data migration, distributed data processing, data warehousing, and large-scale data transformation initiatives.
 
-* End-to-end ETL/ELT pipeline development
-* Azure Databricks and PySpark engineering
-* Medallion Architecture (Bronze, Silver, Gold)
-* Delta Lake and Unity Catalog
-* Data Warehousing and Dimensional Modeling
-* Cloud Data Engineering and Data Integration
+Core Expertise:
 
-⸻
+* Enterprise Data Engineering and ETL/ELT Development
+* Azure Databricks, Apache Spark, and PySpark
+* Python, SQL, and Spark SQL
+* Delta Lake and Medallion Architecture (Bronze, Silver, Gold)
+* Unity Catalog and Data Governance
+* Snowflake and dbt
+* Azure Data Factory and AWS
+* Dimensional Modeling and Data Warehousing
+* CI/CD, Azure DevOps, and GitHub
 
-## 🛠️ Technical Skills
-
-Programming & Query Languages
-
-Python | PySpark | SQL
-
-Data Engineering
-
-Azure Databricks | Delta Lake | Apache Spark | Snowflake | dbt
-
-Cloud & Data Platforms
-
-Microsoft Azure | AWS | Azure Data Factory
-
-Architecture & Engineering
-
-Medallion Architecture | ETL/ELT | Data Warehousing | Dimensional Modeling | Data Lakehouse
-
-Tools & DevOps
-
-Git | GitHub | Azure DevOps | JIRA
+Engineering Focus: Building reliable, scalable, and maintainable data pipelines while optimizing Spark workloads and translating complex business requirements into production-ready data solutions.
 
 ⸻
 
-## 🚀 Featured Projects
+🛠️ Technical Skills
+
+Category	Technologies
+Programming	Python, PySpark, SQL, Spark SQL
+Big Data	Apache Spark, Azure Databricks
+Data Platforms	Delta Lake, Snowflake, dbt
+Cloud	Microsoft Azure, AWS
+Data Integration	Azure Data Factory, ETL/ELT
+Architecture	Medallion Architecture, Lakehouse, Data Warehousing
+Data Governance	Unity Catalog, Data Quality
+DevOps & Tools	Git, GitHub, Azure DevOps, JIRA
+
+⸻
+
+🚀 Featured Projects
 
 1. Enterprise Databricks Lakehouse
 
-End-to-end financial data engineering platform implementing Medallion Architecture.
+End-to-end financial data engineering platform implementing enterprise Medallion Architecture with Bronze, Silver, and Gold layers.
 
-Technologies: Azure Databricks, PySpark, Delta Lake, Unity Catalog.
+Key Features:
 
-Repository: View Project
+* Automated data ingestion using Auto Loader
+* PySpark-based data cleansing and transformations
+* Delta Lake and Unity Catalog integration
+* Gold-layer business aggregations
+* Kimball dimensional modelling and star schema
+
+Technologies: Azure Databricks, PySpark, Python, Delta Lake, Unity Catalog.
+
+🔗 View Repository
 
 2. Retail & E-Commerce Lakehouse
 
-End-to-end retail data platform covering customers, products, orders, payments, and deliveries.
+End-to-end retail data platform processing customer, product, order, payment, and delivery datasets through a Medallion Architecture.
+
+Key Features:
+
+* Multi-dataset Bronze ingestion
+* Silver-layer data cleansing and transformation
+* Gold-layer business aggregations
+* Customer and product dimensional modelling
+* Fact and dimension tables
 
 Technologies: Databricks, PySpark, Delta Lake, Unity Catalog.
 
-3. Cloud Data Engineering
+🔗 Explore GitHub Projects
 
-Hands-on projects exploring cloud-based data integration, warehousing, and transformation.
+3. AWS Insurance Data Engineering
+
+Hands-on cloud data engineering project focused on building an insurance data warehouse using modern cloud and transformation technologies.
 
 Technologies: AWS, Snowflake, dbt, Python, SQL.
 
+🔗 Explore GitHub Repositories
+
 ⸻
 
-## 🏗️ Architecture Expertise
+🏗️ Architecture & Engineering Expertise
 
-* Enterprise Data Lakehouse
-* Medallion Architecture
+* Enterprise Data Lakehouse Architecture
+* Medallion Architecture (Bronze, Silver, Gold)
 * Batch and Incremental Data Processing
-* Dimensional Modeling
-* Data Integration and Transformation
-* Data Quality and Governance
+* Distributed Data Processing with Apache Spark
+* Dimensional Modeling and Star Schema
+* Cloud Data Integration and Migration
+* Data Governance and Data Quality
+* Performance Optimization and Scalable ETL/ELT Pipelines
 
 ⸻
 
-## 🤝 Connect With Me
+🤝 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tajamulhussainca/" target="_blank">
@@ -93,4 +119,6 @@ Technologies: AWS, Snowflake, dbt, Python, SQL.
     <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-black?style=for-the-badge&logo=github" />
   </a>
 </p>
-
+<p align="center">
+  Open to connecting with data engineering professionals and discussing modern data platforms, cloud technologies, and engineering solutions.
+</p>
