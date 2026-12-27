@@ -68,7 +68,6 @@ Key Features:
 
 Technologies: Azure Databricks, PySpark, Python, Delta Lake, Unity Catalog.
 
-🔗 View Repository
 
 2. Retail & E-Commerce Lakehouse
 
@@ -84,7 +83,7 @@ Key Features:
 
 Technologies: Databricks, PySpark, Delta Lake, Unity Catalog.
 
-🔗 Explore GitHub Projects
+
 
 3. AWS Insurance Data Engineering
 
@@ -92,7 +91,7 @@ Hands-on cloud data engineering project focused on building an insurance data wa
 
 Technologies: AWS, Snowflake, dbt, Python, SQL.
 
-🔗 Explore GitHub Repositories
+
 
 ⸻
 
