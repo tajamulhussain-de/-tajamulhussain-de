@@ -14,7 +14,7 @@
 
 ⸻
 
-👨‍💻 About Me
+## 👨‍💻 About Me
 
 Senior Data Engineer with 10+ years of experience designing, developing, and optimizing enterprise-scale data engineering solutions across Banking, Insurance, and Healthcare domains.
 
@@ -22,7 +22,7 @@ Experienced in building scalable data platforms, modern Lakehouse architectures,
 
 My experience spans enterprise data integration, cloud data migration, distributed data processing, data warehousing, and large-scale data transformation initiatives.
 
-Core Expertise:
+## Core Expertise:
 
 * Enterprise Data Engineering and ETL/ELT Development
 * Azure Databricks, Apache Spark, and PySpark
@@ -38,7 +38,7 @@ Engineering Focus: Building reliable, scalable, and maintainable data pipelines 
 
 ⸻
 
-🛠️ Technical Skills
+## 🛠️ Technical Skills
 
 Category	Technologies
 Programming	Python, PySpark, SQL, Spark SQL
@@ -52,7 +52,7 @@ DevOps & Tools	Git, GitHub, Azure DevOps, JIRA
 
 ⸻
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
 1. Enterprise Databricks Lakehouse
 
@@ -96,7 +96,7 @@ Technologies: AWS, Snowflake, dbt, Python, SQL.
 
 ⸻
 
-🏗️ Architecture & Engineering Expertise
+## 🏗️ Architecture & Engineering Expertise
 
 * Enterprise Data Lakehouse Architecture
 * Medallion Architecture (Bronze, Silver, Gold)
@@ -109,7 +109,7 @@ Technologies: AWS, Snowflake, dbt, Python, SQL.
 
 ⸻
 
-🤝 Connect With Me
+## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tajamulhussainca/" target="_blank">
