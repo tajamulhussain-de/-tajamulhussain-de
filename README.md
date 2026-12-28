@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="assets/tajamul-data-engineer.svg"
+       alt="Tajamul Hussain - Senior Data Engineer"
+       width="100%" />
+</div>
+
 <h1 align="center">Hi, I'm Tajamul Hussain 👋</h1>
 <h3 align="center">Senior Data Engineer | Azure Databricks | PySpark | Python | SQL | Snowflake</h3>
 <p align="center">
