@@ -40,15 +40,15 @@ Engineering Focus: Building reliable, scalable, and maintainable data pipelines 
 
 ## 🛠️ Technical Skills
 
-Category	Technologies
-Programming	Python, PySpark, SQL, Spark SQL
-Big Data	Apache Spark, Azure Databricks
-Data Platforms	Delta Lake, Snowflake, dbt
-Cloud	Microsoft Azure, AWS
-Data Integration	Azure Data Factory, ETL/ELT
-Architecture	Medallion Architecture, Lakehouse, Data Warehousing
-Data Governance	Unity Catalog, Data Quality
-DevOps & Tools	Git, GitHub, Azure DevOps, JIRA
+* Category: Technologies
+* Programming: Python, PySpark, SQL, Spark SQL
+* Big Data: Apache Spark, Azure Databricks
+* Data Platforms: Delta Lake, Snowflake, dbt
+* Cloud: Microsoft Azure, AWS
+* Data Integration: Azure Data Factory, ETL/ELT
+* Architecture:	Medallion Architecture, Lakehouse, Data Warehousing
+* Data Governance:	Unity Catalog, Data Quality
+* DevOps & Tools:	Git, GitHub, Azure DevOps, JIRA
 
 ⸻
 
